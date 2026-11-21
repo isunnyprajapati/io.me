@@ -18,7 +18,7 @@ export const MoreMe = () => {
                 </a>
                 <div className="flex flex-col justify-center items-start">
                     <span className="font-semibold text-text-0 text-2xl">About</span>
-                    <span className="text-text-1 font-sans">A little bit about me</span>
+                    <span className="text-text-1 font-sans">A little bit about me.</span>
                 </div>
                 <div className="text-text-0">
                     Hello, I'm Sunny. I like writing software that scales, design systems, and try to have fun. Besides programming, you'll

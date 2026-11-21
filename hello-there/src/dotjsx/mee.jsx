@@ -22,47 +22,47 @@ export const Mee = () => {
                 <KnowMore className={"xl:hidden"} />
                 <article className="w-full">
                     <span className="font-sans text-text-0 font-bold my-5">Posts</span>
-                    <ul className="text-text-0 mt-4 w-full">
-                        <li className="decoration-none flex not-sm:flex-col">
+                    <ul className="text-text-0 my-4 flex flex-col w-full gap-1 max-[768px]:gap-4">
+                        <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="/posts/knowledge">Knowledge</a>
-                            <span className="not-sm:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
+                            <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
                             <span className="text-text-1 w-fit whitespace-nowrap">Nov 17, 2026</span>
                         </li>
-                        <li className="decoration-none flex not-sm:flex-col">
+                        <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="/posts/listens">iListen</a>
-                            <span className="not-sm:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
+                            <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
                             <span className="text-text-1 w-fit whitespace-nowrap">Nov 2, 2026</span>
                         </li>
-                        <li className="decoration-none flex not-sm:flex-col">
+                        <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="/posts/wish">iWish</a>
-                            <span className="not-sm:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
+                            <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
                             <span className="text-text-1 w-fit whitespace-nowrap">Oct 13, 2026</span>
                         </li>
                     </ul>
-                    <div className="py-5"></div>
+                    <div className="py-3"></div>
                     <span className="font-sans text-text-0 font-bold my-5">Projects</span>
-                    <ul className="py-5">
+                    <ul className="py-6">
                         <span className="text-text-1">
                             A few screengrabs from my <span className="italic">personal</span> work.
                         </span>
-                        <div className="flex gap-3 aspect-auto pt-5 not-sm:flex-col">
-                            <div className="w-80 max-w-xl not-sm:w-full">
+                        <div className="flex gap-3 aspect-auto mt-7 max-[768px]:flex-col">
+                            <div className="w-80 max-w-xl max-[768px]:w-80 not-sm:w-full!">
                                 <img className="rounded-md" src="/grab-3.png" alt="" />
                             </div>
-                            <div className="w-80 max-w-xl not-sm:w-full">
+                            <div className="w-80 max-w-xl max-[768px]:w-80 not-sm:w-full!">
                                 <img className="rounded-md" src="/grab-4.png" alt="" />
                             </div>
                         </div>
                     </ul>
-                    <ul className="text-text-0 mt-4 w-full">
-                        <li className="decoration-none flex not-sm:flex-col">
+                    <ul className="text-text-0 my-4 w-full">
+                        <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="https://ecribe.online">Ecribe</a>
-                            <span className="not-sm:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
+                            <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
                             <span className="text-text-1 w-fit whitespace-nowrap">May 16, 2026</span>
                         </li>
                     </ul>
                 </article>
-                <span className="text-text-1 mt-5 italic text-sm">See ya till next time!</span>
+                <span className="text-text-1 mt-5 italic text-sm">Until next time!</span>
                 <div className="block xl:hidden mt-10 text-text-1 hover:text-text-0">
                     <a href="https://github.com/isunnyprajapati">[Github]</a>
                 </div>
