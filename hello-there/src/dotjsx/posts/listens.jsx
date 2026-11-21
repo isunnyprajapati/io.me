@@ -7,7 +7,7 @@ export const Listens = () => {
     }, []);
     return (
         <div className="max-w-3xl w-full h-full flex shrink-0 justify-center items-center flex-col">
-            <main className="flex flex-col gap-10 mt-10 xl:mt-50 px-5 justify-center items-start w-full">
+            <main className="flex flex-col gap-10 my-10 xl:my-50 px-5 justify-center items-start w-full">
                 <a
                     href="/"
                     className="text-text-1 font-sans flex justify-center items-center gap-2 transition ease-in-out duration-200 cursor-pointer rounded-sm 
@@ -20,7 +20,7 @@ export const Listens = () => {
                     <span className="font-semibold text-text-0 text-2xl">iListen</span>
                     <span className="text-text-1 font-sans">Nov 2, 2026</span>
                 </section>
-                <article className="mb-5">
+                <article className="">
                     <div className="text-text-1 mb-5">
                         <p className="font-sans italic">These are some songs I often listen.</p>
                         <ul className="text-text-1 mt-4">
@@ -213,7 +213,7 @@ export const Listens = () => {
                             </li>
                         </ul>
                     </div>
-                    <div className="text-text-1 mb-5">
+                    <div className="text-text-1">
                         <p className="font-sans italic">
                             Hindi playlist is private <span className="font-bold">hehehe</span>.
                         </p>

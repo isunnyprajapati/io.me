@@ -7,7 +7,7 @@ export const Wish = () => {
     }, []);
     return (
         <div className="max-w-3xl w-full h-full flex shrink-0 justify-center items-center flex-col">
-            <main className="flex flex-col gap-10 mt-10 xl:mt-50 px-5 justify-center items-start w-full">
+            <main className="flex flex-col gap-10 my-10 xl:my-50 px-5 justify-center items-start w-full">
                 <a
                     href="/"
                     className="text-text-1 font-sans flex justify-center items-center gap-2 transition ease-in-out duration-200 cursor-pointer rounded-sm 

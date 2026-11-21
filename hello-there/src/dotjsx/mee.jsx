@@ -11,18 +11,22 @@ export const Mee = () => {
                     <a href="https://github.com/isunnyprajapati">[Github]</a>
                 </div>
             </aside>
-            <main className="mn-1 max-w-3xl w-full shrink-0 flex flex-col items-start px-4">
-                <section className="mn-2 text-text-0 flex gap-5 items-center mb-15 w-full">
-                    <img className="h-22 w-auto rounded-[50%]" src="/mee.png" alt="" />
-                    <div className="mn-3 flex flex-col self-end">
-                        <span className="text-2xl text-text-0">sunny</span>
-                        <span className="text-text-1 font-sans">A programmer I guess.</span>
+            <main className="mn-1 max-w-3xl w-full shrink-0 flex flex-col items-start px-4 gap-5">
+                <section className="mn-2 text-text-0 ">
+                    <div className="flex gap-5 items-center w-full pb-5">
+                        <img className="h-20 w-auto rounded-[50%]" src="/mee.png" alt="" />
+                        <div className="mn-3 flex flex-col self-end">
+                            <span className="text-2xl text-text-0 font-semibold">sunny</span>
+                            <span className="text-text-1 font-sans">A programmer I guess.</span>
+                        </div>
                     </div>
                 </section>
-                <KnowMore className={"xl:hidden"} />
                 <article className="w-full">
-                    <span className="font-sans text-text-0 font-bold my-5">Posts</span>
-                    <ul className="text-text-0 my-4 flex flex-col w-full gap-1 max-[768px]:gap-4">
+                    <KnowMore className={"xl:hidden"} />
+                    <div className="w-full mb-5 mt-7">
+                        <span className="font-sans text-text-0 font-bold">Posts</span>
+                    </div>
+                    <ul className="text-text-0 my-5 flex flex-col w-full gap-1 max-[768px]:gap-4">
                         <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="/posts/knowledge">Knowledge</a>
                             <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
@@ -39,13 +43,16 @@ export const Mee = () => {
                             <span className="text-text-1 w-fit whitespace-nowrap">Oct 13, 2026</span>
                         </li>
                     </ul>
-                    <div className="py-3"></div>
-                    <span className="font-sans text-text-0 font-bold my-5">Projects</span>
-                    <ul className="py-6">
-                        <span className="text-text-1">
-                            A few screengrabs from my <span className="italic">personal</span> work.
-                        </span>
-                        <div className="flex gap-3 aspect-auto mt-7 max-[768px]:flex-col">
+                    <div className="mb-5 mt-7 w-full">
+                        <span className="font-sans text-text-0 font-bold">Projects</span>
+                    </div>
+                    <ul className="my-5">
+                        <div className="w-full my-5">
+                            <span className="text-text-1">
+                                A few screengrabs from my <span className="italic">personal</span> work.
+                            </span>
+                        </div>
+                        <div className="flex gap-3 aspect-auto my-7 max-[768px]:flex-col">
                             <div className="w-80 max-w-xl max-[768px]:w-80 not-sm:w-full!">
                                 <img className="rounded-md" src="/grab-3.png" alt="" />
                             </div>
@@ -54,7 +61,7 @@ export const Mee = () => {
                             </div>
                         </div>
                     </ul>
-                    <ul className="text-text-0 my-4 w-full">
+                    <ul className="text-text-0 my-5 w-full">
                         <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="https://ecribe.online">Ecribe</a>
                             <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
@@ -62,8 +69,10 @@ export const Mee = () => {
                         </li>
                     </ul>
                 </article>
-                <span className="text-text-1 mt-5 italic text-sm">Until next time!</span>
-                <div className="block xl:hidden mt-10 text-text-1 hover:text-text-0">
+                <div className="">
+                    <span className="text-text-1 italic text-sm">Until next time!</span>
+                </div>
+                <div className="block xl:hidden text-text-1 hover:text-text-0">
                     <a href="https://github.com/isunnyprajapati">[Github]</a>
                 </div>
             </main>
@@ -79,7 +88,7 @@ export const Mee = () => {
 const KnowMore = ({ className }) => {
     return (
         <div className={`w-full ${className}`}>
-            <div className="text-text-1 inline-block mb-7 border-l-3 pl-5 border-text-1/10">
+            <div className="text-text-1 inline-block border-l-3 pl-5 border-text-1/10">
                 <div className="flex-wrap justify-center items-center mr-2">
                     <span className="">Perhaps you want to know more </span>
                     <span className="">
