@@ -26,7 +26,7 @@ export const Listens = () => {
                         <ul className="text-text-1 mt-4">
                             <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
-                                    About you
+                                    About You
                                 </a>
                                 -<span>The 1975</span>
                             </li>
@@ -74,6 +74,12 @@ export const Listens = () => {
                             </li>
                             <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
+                                    Sailor Song
+                                </a>
+                                -<span>Gigi Perez</span>
+                            </li>
+                            <li className="flex gap-4 ">
+                                <a href="" className="text-text-0">
                                     Is It Just Me?
                                 </a>
                                 -<span>Sasha Alex Sloan</span>
@@ -83,12 +89,6 @@ export const Listens = () => {
                                     This Town (feat. Sasha Sloan)
                                 </a>
                                 -<span>Sasha Alex Sloan</span>
-                            </li>
-                            <li className="flex gap-4 ">
-                                <a href="" className="text-text-0">
-                                    Sailor Song
-                                </a>
-                                -<span>Gigi Perez</span>
                             </li>
                             <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
@@ -114,9 +114,9 @@ export const Listens = () => {
                         </ul>
                     </div>
                     <div className="text-text-1 mb-5">
-                        <p className="font-sans italic">
+                        {/* <p className="font-sans italic">
                             Here are some <span className="font-bold line-through">melodic reverie</span>.
-                        </p>
+                        </p> */}
                         <ul className="text-text-1 mt-4">
                             <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
@@ -138,24 +138,6 @@ export const Listens = () => {
                             </li>
                             <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
-                                    closer to you
-                                </a>
-                                -<span>kanegi</span>
-                            </li>
-                            <li className="flex gap-4 ">
-                                <a href="" className="text-text-0">
-                                    probably
-                                </a>
-                                -<span>kanegi</span>
-                            </li>
-                            <li className="flex gap-4 ">
-                                <a href="" className="text-text-0">
-                                    side street love
-                                </a>
-                                -<span>kanegi</span>
-                            </li>
-                            <li className="flex gap-4 ">
-                                <a href="" className="text-text-0">
                                     double take
                                 </a>
                                 -<span>Dhruv</span>
@@ -168,33 +150,33 @@ export const Listens = () => {
                             </li>
                             <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
+                                    I Wanna Be Yours
+                                </a>
+                                -<span>Arctic Monkeys</span>
+                            </li>
+                            <li className="flex gap-4 ">
+                                <a href="" className="text-text-0">
+                                    Co2
+                                </a>
+                                -<span>Prateek Kuhad</span>
+                            </li>
+                            <li className="flex gap-4 ">
+                                <a href="" className="text-text-0">
+                                    When Will Tomorrow Come
+                                </a>
+                                -<span>Ian Luxton</span>
+                            </li>
+                            <li className="flex gap-4 ">
+                                <a href="" className="text-text-0">
                                     Fallin' All in You
                                 </a>
                                 -<span>Shawn Mendes</span>
                             </li>
                             <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
-                                    Forever
-                                </a>
-                                -<span>rei brown</span>
-                            </li>
-                            <li className="flex gap-4 ">
-                                <a href="" className="text-text-0">
                                     Perfect
                                 </a>
                                 -<span>Ed Sheeran</span>
-                            </li>
-                            <li className="flex gap-4 ">
-                                <a href="" className="text-text-0">
-                                    Shape of You
-                                </a>
-                                -<span>Ed Sheeran</span>
-                            </li>
-                            <li className="flex gap-4 ">
-                                <a href="" className="text-text-0">
-                                    Dandelions
-                                </a>
-                                -<span>Ruth B.</span>
                             </li>
                             <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
@@ -215,8 +197,20 @@ export const Listens = () => {
                     </div>
                     <div className="text-text-1">
                         <p className="font-sans italic">
-                            Hindi playlist is private <span className="font-bold">hehehe</span>.
+                            I keep Hindi playlist private <span className="font-bold">but</span>...
                         </p>
+                        <div className="my-4">
+                            <span className="italic font-sans">Weirdly this song is on repeat for quite a while. no reason!</span>
+                            <li className="flex gap-4 ">
+                                <a href="" className="text-text-0">
+                                    Love Note
+                                </a>
+                                -<span>Faizan & RYDM</span>
+                            </li>
+                            <div>
+                                <span className="italic font-sans">this part: </span>1:11 - 1:43
+                            </div>
+                        </div>
                     </div>
                 </article>
             </main>
