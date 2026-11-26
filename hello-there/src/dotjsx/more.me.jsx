@@ -10,7 +10,7 @@ export const MoreMe = () => {
             <main className="flex flex-col gap-10 mt-10 xl:mt-20 px-5 justify-center items-start">
                 <a
                     href="/"
-                    className="text-text-1 font-sans flex justify-center items-center gap-2 transition ease-in-out duration-200 cursor-pointer rounded-sm 
+                    className="text-text-0 font-sans flex justify-center items-center gap-2 transition ease-in-out duration-200 cursor-pointer rounded-sm 
                             not-xl:flex xl:fixed xl:top-10 xl:left-20"
                 >
                     <ArrowLeft />

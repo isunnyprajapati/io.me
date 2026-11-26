@@ -4,6 +4,7 @@ import { MoreMe } from "./more.me";
 import { Wish } from "./posts/wish";
 import { Listens } from "./posts/listens";
 import { Knowledge } from "./posts/knowledge";
+import { Frustration } from "./posts/frustration";
 
 export default function App() {
     return (
@@ -13,6 +14,7 @@ export default function App() {
             <Route path="/posts/wish" element={<Wish />} />
             <Route path="/posts/listens" element={<Listens />} />
             <Route path="/posts/knowledge" element={<Knowledge />} />
+            <Route path="/posts/frustration" element={<Frustration />} />
             <Route
                 path="*"
                 element={

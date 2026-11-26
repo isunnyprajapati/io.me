@@ -10,7 +10,7 @@ export const Listens = () => {
             <main className="flex flex-col gap-10 my-10 xl:my-50 px-5 justify-center items-start w-full">
                 <a
                     href="/"
-                    className="text-text-1 font-sans flex justify-center items-center gap-2 transition ease-in-out duration-200 cursor-pointer rounded-sm 
+                    className="text-text-0 font-sans flex justify-center items-center gap-2 transition ease-in-out duration-200 cursor-pointer rounded-sm 
                                 not-xl:flex xl:fixed xl:top-10 xl:left-20"
                 >
                     <ArrowLeft />
@@ -114,22 +114,7 @@ export const Listens = () => {
                         </ul>
                     </div>
                     <div className="text-text-1 mb-5">
-                        {/* <p className="font-sans italic">
-                            Here are some <span className="font-bold line-through">melodic reverie</span>.
-                        </p> */}
                         <ul className="text-text-1 mt-4">
-                            <li className="flex gap-4 ">
-                                <a href="" className="text-text-0">
-                                    about you
-                                </a>
-                                -<span>The 1975</span>
-                            </li>
-                            <li className="flex gap-4 ">
-                                <a href="" className="text-text-0">
-                                    august
-                                </a>
-                                -<span>Taylor Swift</span>
-                            </li>
                             <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
                                     cardigan
@@ -210,6 +195,12 @@ export const Listens = () => {
                             <div>
                                 <span className="italic font-sans">this part: </span>1:11 - 1:43
                             </div>
+                            <li className="flex gap-4 ">
+                                <a href="" className="text-text-0">
+                                    Zaalima
+                                </a>
+                                -<span>hamare Arijit Singh</span>
+                            </li>
                         </div>
                     </div>
                 </article>

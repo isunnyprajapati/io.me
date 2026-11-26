@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { ArrowLeft } from "./more.me";
 export const Mee = () => {
     useEffect(() => {
         const main_ttl = document.getElementById("main-ttl");
@@ -7,11 +8,19 @@ export const Mee = () => {
     return (
         <div className="flex shrink-0 w-full items-center justify-center my-10 xl:px-25">
             <aside className="w-full">
-                <div className="hidden xl:block fixed bottom-10 left-30 text-text-1 hover:text-text-0">
+                <div className="hidden xl:block fixed bottom-10 left-30 text-text-0 hover:text-text-0">
                     <a href="https://github.com/isunnyprajapati">[Github]</a>
                 </div>
             </aside>
             <main className="mn-1 max-w-3xl w-full shrink-0 flex flex-col items-start px-4 gap-5">
+                <a
+                    className="text-text-0 mb-4 font-sans flex justify-center items-center gap-2 transition ease-in-out duration-200 cursor-pointer rounded-sm 
+                    not-xl:flex xl:fixed xl:top-10 xl:left-20"
+                    href="https://ecribe.online"
+                >
+                    <ArrowLeft />
+                    ecribe.online
+                </a>
                 <section className="mn-2 text-text-0 ">
                     <div className="flex gap-5 items-center w-full pb-5">
                         <img className="h-20 w-auto rounded-[50%]" src="/mee.png" alt="" />
@@ -27,6 +36,11 @@ export const Mee = () => {
                         <span className="font-sans text-text-0 font-bold">Posts</span>
                     </div>
                     <ul className="text-text-0 my-5 flex flex-col w-full gap-1 max-[768px]:gap-4">
+                        <li className="decoration-none flex max-[768px]:flex-col">
+                            <a href="/posts/frustration">Frustration</a>
+                            <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
+                            <span className="text-text-1 w-fit whitespace-nowrap">Nov 26, 2026</span>
+                        </li>
                         <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="/posts/knowledge">Knowledge</a>
                             <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
@@ -72,7 +86,7 @@ export const Mee = () => {
                 <div className="">
                     <span className="text-text-1 italic text-sm">Until next time!</span>
                 </div>
-                <div className="block xl:hidden text-text-1 hover:text-text-0">
+                <div className="block xl:hidden text-text-0 hover:text-text-0">
                     <a href="https://github.com/isunnyprajapati">[Github]</a>
                 </div>
             </main>

@@ -10,7 +10,7 @@ export const Wish = () => {
             <main className="flex flex-col gap-10 my-10 xl:my-50 px-5 justify-center items-start w-full">
                 <a
                     href="/"
-                    className="text-text-1 font-sans flex justify-center items-center gap-2 transition ease-in-out duration-200 cursor-pointer rounded-sm 
+                    className="text-text-0 font-sans flex justify-center items-center gap-2 transition ease-in-out duration-200 cursor-pointer rounded-sm 
                                 not-xl:flex xl:fixed xl:top-10 xl:left-20"
                 >
                     <ArrowLeft />
@@ -21,7 +21,7 @@ export const Wish = () => {
                     <span className="text-text-1 font-sans">Oct 13, 2026</span>
                 </div>
                 <div className="text-text-0">
-                    <p>I wish times could be the way they were eight years ago.</p>
+                    <p>I wish times could be the way they were six years ago.</p>
                 </div>
             </main>
         </div>
