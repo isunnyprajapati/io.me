@@ -17,16 +17,19 @@ export const Frustration = () => {
                     Home
                 </a>
                 <section className="flex flex-col justify-center items-start">
-                    <span className="font-semibold text-text-0 text-2xl">I hate BBD! hate! hate! hate! </span>
+                    <span className="font-semibold text-text-0 text-2xl">I hate BBD! hate! hate! hate!</span>
                     <span className="text-text-1 font-sans">Nov 26, 2026</span>
                 </section>
                 <article className="mb-5">
                     <div className="text-text-0">
                         <p className="mb-5">
-                            I hate BBD. I don't like anyone there. They are all a bunch of idiots. They got no brain cells. Their neurons
-                            are rusted.
+                            I hate BBD. I don't like anyone there. I don't know why am I even here. I don't wanna go there. Damm this exam!
                         </p>
-                        <p className="my-5">Why am I even here. I don't wanna go there. Damm this exam!!!</p>
+                        <p className="my-5">
+                            Or maybe I'm only frustrated because I think others are idiot, they never understand and they will never
+                            understand. And that's why I don't usually talk to anyone.
+                        </p>
+                        <p className="my-5">Anyway I can only feel sorry for myself for being an idiot.</p>
                     </div>
                 </article>
             </main>

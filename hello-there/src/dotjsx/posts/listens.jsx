@@ -185,7 +185,7 @@ export const Listens = () => {
                             I keep Hindi playlist private <span className="font-bold">but</span>...
                         </p>
                         <div className="my-4">
-                            <span className="italic font-sans">Weirdly this song is on repeat for quite a while. no reason!</span>
+                            <span className="italic font-sans">Weirdly this song is on repeat for quite a while.</span>
                             <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
                                     Love Note
@@ -195,12 +195,12 @@ export const Listens = () => {
                             <div>
                                 <span className="italic font-sans">this part: </span>1:11 - 1:43
                             </div>
-                            <li className="flex gap-4 ">
+                            {/* <li className="flex gap-4 ">
                                 <a href="" className="text-text-0">
                                     Zaalima
                                 </a>
                                 -<span>hamare Arijit Singh</span>
-                            </li>
+                            </li> */}
                         </div>
                     </div>
                 </article>

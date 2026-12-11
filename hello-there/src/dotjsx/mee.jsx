@@ -36,21 +36,21 @@ export const Mee = () => {
                         <span className="font-sans text-text-0 font-bold">Posts</span>
                     </div>
                     <ul className="text-text-0 my-5 flex flex-col w-full gap-1 max-[768px]:gap-4">
-                        <li className="decoration-none flex max-[768px]:flex-col">
+                        {/* <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="/posts/frustration">Frustration</a>
                             <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
                             <span className="text-text-1 w-fit whitespace-nowrap">Nov 26, 2026</span>
-                        </li>
+                        </li> */}
                         <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="/posts/knowledge">Knowledge</a>
                             <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
                             <span className="text-text-1 w-fit whitespace-nowrap">Nov 17, 2026</span>
                         </li>
-                        <li className="decoration-none flex max-[768px]:flex-col">
+                        {/* <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="/posts/listens">iListen</a>
                             <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>
                             <span className="text-text-1 w-fit whitespace-nowrap">Nov 2, 2026</span>
-                        </li>
+                        </li> */}
                         <li className="decoration-none flex max-[768px]:flex-col">
                             <a href="/posts/wish">iWish</a>
                             <span className="max-[768px]:hidden border-dark-5 grow border-b-2 border-dashed h-0 mt-4 mx-5 divide-dashed"></span>

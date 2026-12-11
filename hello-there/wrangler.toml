@@ -2,5 +2,10 @@
 name = "iome"
 pages_build_output_dir = "dist"
 compatibility_date = "2026-07-04"
+compatibility_flags = ["nodejs_compat"]
 
 [env.production]
+
+[[hyperdrive]]
+"binding" = "HYPERDRIVE"
+"id" = "b1de17008a60497a81a810ebe70e3121"
