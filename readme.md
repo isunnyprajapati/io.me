@@ -6,7 +6,7 @@ I've written a variety of programs since my first year of university. Back when 
 
 ### Skills
 ```
-[Go · Java · JavaScript]
+[Go · Java · TypeScript]
 [React · Express]
 [PostgresSQL]
 [Git · Docker]
